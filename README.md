@@ -13,7 +13,7 @@ Python · PyTorch · C · C++ · Embedded Linux · Qt · Git
 
 | [STM32-Whack-a-mole](https://github.com/rotun0010/Project-STM32-Whack-a-mole) | STM32 개발 환경 구축 및 FND 출력 회로 구성·배선 (팀, STM32 세팅 및 FND 담당) | STM32F411RE, STM32CubeMX, GPIO, 74HC595 |
 
-| [Earthquake-Monitoring-System](https://github.com/rotun0010/Project-Earthquake-Monitoring-System-for-Buildings) | 건물 지진 모니터링 시스템의 센서·서보 및 Bluetooth 표시 보드 구현, 하드웨어 배선 및 프로토타입 제작 (팀, 보드 구현 담당) | STM32, MPU6050, UART, I2C, PWM, ESP8266, LCD1602 |
+| [Earthquake-Monitoring-System](https://github.com/rotun0010/Project-Earthquake-Monitoring-System-for-Buildings) | 건물 지진 모니터링 시스템의 센서·서보 및 Bluetooth 표시 보드 구현, 하드웨어 배선 및 프로토타입 제작 (팀, 보드 구현 담당) | STM32, MPU6050, UART, I2C, PWM, ESP8266 |
 
 | (생성형 AI 프로젝트) | 진행 중, 완료 후 공개 | |
 
